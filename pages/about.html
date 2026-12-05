@@ -7,6 +7,75 @@
     <title>Home | Nithya Innovations</title>
     <link rel="stylesheet" href="../css/style.css">
   </head>
+  <style>
+    .grid.two {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.grid.three {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.grid.four {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.section {
+    padding: 80px 0;
+}
+
+.section-head {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    height: 100%;
+}
+
+.card ul {
+    padding-left: 18px;
+    margin-top: 15px;
+}
+
+.text-center {
+    text-align: center;
+}
+
+@media (max-width: 992px) {
+    .grid.two,
+    .grid.three,
+    .grid.four {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .grid.two,
+    .grid.three,
+    .grid.four {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 60px 0;
+    }
+
+    .page-hero h1 {
+        font-size: 2rem;
+    }
+}
+  </style>
   <body>
     <header class="nav-wrap">
       <nav class="nav"><a class="brand" href="../index.html"><span class="brand-mark">ni</span> nithya innovations</a>
@@ -19,75 +88,369 @@
             
       </nav>
     </header>
-    <main>
-      <div class="page-hero">
-        <div class="container"><span class="eyebrow">Our story</span>
-          <h1>Meet the Minds Behind Nithya Innovations</h1>
-          <p class="sub">A team of passionate educators, innovators, and mentors dedicated to empowering students through hands-on STEM learning.</p>
-        </div>
-      </div>
-      <section class="section">
+   <main>
+
+    <section class="page-hero">
         <div class="container">
-          <div class="grid four">
-            <div class="card">
-              <div class="visual">👨‍💻</div>
-              <h3>Hemanth Sai Lankalapalli</h3>
-              <p class="meta">Founder</p>
-              <p>Building a learning environment where students explore technology with curiosity and turn ideas into real-world solutions.</p>
-            </div>
-            <div class="card">
-              <div class="visual">🎓</div>
-              <h3>Prof. Praveen Babu</h3>
-              <p class="meta">Honorary Advisor</p>
-              <p>Academic, research, and industry experience across electronics, robotics, signal processing, and machine learning.</p>
-            </div>
-            <div class="card">
-              <div class="visual">🧑‍🏫</div>
-              <h3>Jeevan</h3>
-              <p class="meta">Trainer</p>
-              <p>Focused on engaging practical learning, student confidence, and encouraging young minds.</p>
-            </div>
-            <div class="card">
-              <div class="visual">🧑‍🔬</div>
-              <h3>Dhanunjay</h3>
-              <p class="meta">Trainer</p>
-              <p>Connects knowledge with real-world applications and helps students develop problem-solving skills.</p>
-            </div>
-          </div>
-          <div class="stats">
-            <div class="stat"><strong>2,500+</strong><span>Young makers</span></div>
-            <div class="stat"><strong>150+</strong><span>Workshops</span></div>
-            <div class="stat"><strong>300+</strong><span>Projects</span></div>
-            <div class="stat"><strong>20+</strong><span>Partnerships</span></div>
-          </div>
+            <span class="eyebrow">About Nitya Innovations Pvt. Ltd.</span>
+            <h1>Empowering Ideas. Inspiring Innovation. Building the Future.</h1>
+            <p class="sub">
+                Bridging the gap between learning, innovation, and product development through
+                practical education, STEM solutions, DIY kits, and startup support.
+            </p>
         </div>
-      </section>
-      <section class="section soft">
+    </section>
+
+    <section class="section">
         <div class="container">
-          <div class="section-head"><span class="eyebrow">What we stand for</span>
-            <h2>Learning that sparks possibility</h2>
-          </div>
-          <div class="grid four">
+
             <div class="card">
-              <h3>01 · Learn by doing</h3>
-              <p>Every concept is taught through a real hands-on project.</p>
+                <p>
+                    At <strong>Nitya Innovations Pvt. Ltd.</strong>, we believe that innovation begins
+                    with curiosity, creativity, and the courage to turn ideas into reality.
+                </p>
+
+                <p>
+                    We are an innovation-driven company focused on making practical learning
+                    accessible, encouraging creative thinking, and transforming innovative ideas into meaningful products.
+                </p>
+
+                <p>
+                    Our work primarily focuses on providing high-quality DIY kits,
+                    STEM-based educational solutions, and hands-on learning experiences
+                    for students, educational institutions, STEM education centres, and training institutes.
+                </p>
+
+                <p>
+                    Beyond education, we support entrepreneurs and startups through structured
+                    Idea-to-MVP development services, helping transform concepts into real-world products.
+                </p>
             </div>
-            <div class="card">
-              <h3>02 · Affordable for all</h3>
-              <p>Quality STEM education should be accessible to every family.</p>
-            </div>
-            <div class="card">
-              <h3>03 · Mentors who care</h3>
-              <p>Instructors guide every student in a safe, encouraging environment.</p>
-            </div>
-            <div class="card">
-              <h3>04 · Built for Vizag</h3>
-              <p>Rooted in Visakhapatnam and committed to young innovators.</p>
-            </div>
-          </div>
+
         </div>
-      </section>
-    </main>
+    </section>
+
+    <section class="section soft">
+        <div class="container">
+
+            <div class="section-head">
+                <span class="eyebrow">Who We Are</span>
+                <h2>Turning Ideas Into Reality</h2>
+            </div>
+
+            <div class="card">
+                <p>
+                    Nitya Innovations Pvt. Ltd. is a technology and innovation-focused organisation
+                    committed to promoting experiential learning and practical innovation.
+                </p>
+
+                <p>
+                    We bring together education, technology, creativity, and product development
+                    to create solutions that make a difference.
+                </p>
+
+                <p>
+                    Whether it is helping students understand scientific concepts through DIY projects,
+                    enabling institutions to establish STEM learning environments,
+                    or assisting startup founders in building working prototypes,
+                    we aim to turn possibilities into reality.
+                </p>
+
+                <p>
+                    We believe that the best way to learn, innovate, and grow is by building something meaningful.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+
+            <div class="section-head">
+                <span class="eyebrow">What We Do</span>
+                <h2>Innovation, Education & Product Development</h2>
+            </div>
+
+            <div class="grid four">
+
+                <div class="card">
+                    <div class="visual">🔬</div>
+                    <h3>DIY Kits & Educational Solutions</h3>
+                    <p>
+                        Innovative DIY kits designed to simplify complex concepts and
+                        make learning interactive, engaging, and enjoyable.
+                    </p>
+
+                    <ul>
+                        <li>Science DIY Kits</li>
+                        <li>Electronics Learning Kits</li>
+                        <li>Robotics Kits</li>
+                        <li>STEM Activity Kits</li>
+                        <li>Project-Based Learning Materials</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <div class="visual">🏫</div>
+                    <h3>STEM Education Solutions</h3>
+                    <p>
+                        We partner with schools, colleges, and STEM centres to create
+                        engaging practical learning environments that foster innovation,
+                        creativity, and critical thinking.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="visual">🎓</div>
+                    <h3>Training & Skill Development</h3>
+                    <p>
+                        Activity-based learning solutions that combine theory with practical implementation,
+                        helping learners develop industry-relevant skills.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="visual">🚀</div>
+                    <h3>Idea to MVP Development</h3>
+                    <p>
+                        Helping entrepreneurs and startups move from idea validation
+                        to prototypes, proof-of-concepts, and market-ready MVPs.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section soft">
+        <div class="container">
+
+            <div class="section-head">
+                <span class="eyebrow">Startup Services</span>
+                <h2>From Concept to Product</h2>
+            </div>
+
+            <div class="grid two">
+
+                <div class="card">
+                    <h3>Our Startup Support Includes</h3>
+
+                    <ul>
+                        <li>Idea Exploration & Feasibility Assessment</li>
+                        <li>Product Conceptualisation</li>
+                        <li>Proof of Concept (PoC)</li>
+                        <li>Prototype Design & Development</li>
+                        <li>Hardware & Electronics Prototyping</li>
+                        <li>Software Development</li>
+                        <li>MVP Development</li>
+                        <li>Product Testing & Validation</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>Technology Development Partner</h3>
+
+                    <p>
+                        Whether you are an aspiring entrepreneur with an innovative idea
+                        or an early-stage startup looking to build your first product,
+                        Nitya Innovations aims to be your trusted technology and development partner.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+
+            <div class="grid two">
+
+                <div class="card">
+                    <h2>Our Vision</h2>
+
+                    <p>
+                        To become a trusted innovation and technology partner that empowers individuals,
+                        educational institutions, and startups to transform ideas into impactful solutions.
+                    </p>
+
+                    <p>
+                        We envision a future where practical learning, creativity,
+                        and innovation are accessible to everyone.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h2>Our Mission</h2>
+
+                    <ul>
+                        <li>Make STEM learning accessible and engaging</li>
+                        <li>Encourage creativity and innovation</li>
+                        <li>Support educational institutions</li>
+                        <li>Enable skill-oriented training programs</li>
+                        <li>Help entrepreneurs build products</li>
+                        <li>Support startup MVP development</li>
+                        <li>Create meaningful real-world value</li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section soft">
+        <div class="container">
+
+            <div class="section-head">
+                <span class="eyebrow">Why Choose Us</span>
+                <h2>What Makes Us Different</h2>
+            </div>
+
+            <div class="grid three">
+
+                <div class="card">
+                    <h3>Innovation Driven</h3>
+                    <p>Developing practical solutions for real-world challenges.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Hands-On Learning</h3>
+                    <p>Learning through experimentation, projects, and practical experience.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Customized Solutions</h3>
+                    <p>Designed according to institutional and startup requirements.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Idea to Implementation</h3>
+                    <p>Supporting the entire innovation journey from concept to execution.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Quality Focused</h3>
+                    <p>Creating reliable, user-friendly, and valuable solutions.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Collaborative Partnerships</h3>
+                    <p>Working closely with educators, students, innovators, and entrepreneurs.</p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+
+            <div class="section-head">
+                <span class="eyebrow">Who We Serve</span>
+                <h2>Our Customers & Partners</h2>
+            </div>
+
+            <div class="grid three">
+
+                <div class="card">
+                    <h3>Students</h3>
+                    <p>Science, technology, robotics, and innovation enthusiasts.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Schools & Colleges</h3>
+                    <p>Institutions seeking practical and experiential learning solutions.</p>
+                </div>
+
+                <div class="card">
+                    <h3>STEM Education Centres</h3>
+                    <p>Organizations focused on STEM-based education and innovation.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Training Institutes</h3>
+                    <p>Skill development organizations seeking hands-on education solutions.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Entrepreneurs</h3>
+                    <p>Innovators transforming ideas into products.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Early-Stage Startups</h3>
+                    <p>Startups requiring MVP, prototype, and technical support.</p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section soft">
+        <div class="container">
+
+            <div class="section-head">
+                <span class="eyebrow">Our Approach</span>
+                <h2>Learn • Explore • Create • Innovate</h2>
+            </div>
+
+            <div class="card">
+                <p>
+                    We believe knowledge becomes more meaningful when it is applied.
+                </p>
+
+                <p>
+                    By bringing together practical education and technology development,
+                    we create an environment where ideas are encouraged,
+                    experiments lead to discoveries, and innovations become reality.
+                </p>
+
+                <p>
+                    We continuously explore new technologies, opportunities,
+                    and partnerships to expand our impact across education and product development.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+
+            <div class="card text-center">
+                <h2>Let's Build Something Innovative Together!</h2>
+
+                <p>
+                    Whether you are an educational institution looking for STEM solutions,
+                    a training institute seeking practical educational kits,
+                    a student passionate about innovation,
+                    or a startup founder ready to build the next big product,
+                    Nitya Innovations is ready to collaborate.
+                </p>
+
+                <p>
+                    Let's transform ideas into possibilities and possibilities into innovations.
+                </p>
+
+                <h3>
+                    Nitya Innovations Pvt. Ltd.
+                </h3>
+
+                <p>
+                    <strong>Empowering Learning. Enabling Innovation. Building Tomorrow.</strong>
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+</main>
   <footer class="footer">
       <div class="container">
         <div class="footer-grid">
